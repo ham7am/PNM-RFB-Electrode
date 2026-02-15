@@ -116,7 +116,7 @@ path_net = cwd + network_path + network_name
 file_vec = [path_net]
 
 # Setting exporting folder directory and simulation name
-Output_folder = 'File_Name'                     # Output folder 
+Output_folder = 'Output_name'                     # Output folder 
 name0_vec = ['_']                               # Simulation name
 
 # Setting simulation parameters

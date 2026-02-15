@@ -40,7 +40,7 @@ input_dict = {
     "E_red_a": 0.77,                    # Standard reduction potential of the anodic half reaction [V]
     "E_red_c": 0.77,                    # Standard reduction potential of the cathodic half reaction [V]
     "V_step": -0.1,                     # Step change in the cell voltage [V] 
-    "E_cell_final": -1.0,                 # Final value of the cell voltage range [V] # (E_cell < 0 --> Charging, E_cell > 0 --> Discharging)
+    "E_cell_final": -0.3,                 # Final value of the cell voltage range [V] # (E_cell < 0 --> Charging, E_cell > 0 --> Discharging)
     
     # Membrane properties
     "membrane_porosity": 0.58,          # Membrane porosity [m3 void/ m3 total]
@@ -53,7 +53,7 @@ input_dict = {
     "T": 298,                           # Operating temperature [K]
     
     # fullCellRFBSeries network parameter
-    "total_electrode_length": 1.7e-2,   # Electrode length that is approximated [m] (using the ceil function, so the calculated network is slightly larger)
+    "total_electrode_length": 2e-3,   # Electrode length that is approximated [m] (using the ceil function, so the calculated network is slightly larger)
     
     # Numerical settings
     "rel_tol": 5e-5,                    # Relative tolerance between the solutions for two sequential iterations  
